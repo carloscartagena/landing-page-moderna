@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LegalTech Bolivia - Soluciones tecnológicas para el sector legal boliviano. Gestión de casos, documentos y consultas digitales.">
+    <meta name="keywords" content="legaltech, bolivia, abogados, gestión legal, tecnología jurídica">
+    <meta name="author" content="Carlos Cartagena Álvarez">
+    <title>LegalTech Bolivia | Tecnología Jurídica Moderna</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6.4 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <i class="fas fa-scale-balanced"></i>
+                <span>LegalTech<strong>Bolivia</strong></span>
+            </a>
+
+            <div class="nav__menu" id="navMenu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Inicio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Servicios</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#features" class="nav__link">Características</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#pricing" class="nav__link">Planes</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Testimonios</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contacto</a>
+                    </li>
+                </ul>
+
+                <div class="nav__close" id="navClose">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <button class="nav__theme" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="nav__toggle" id="navToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content" data-aos="fade-right">
+                    <span class="hero__subtitle">
+                        <i class="fas fa-rocket"></i> Plataforma Legal #1 en Bolivia
+                    </span>
+                    <h1 class="hero__title">
+                        Transforma tu práctica legal con <span class="gradient-text">tecnología inteligente</span>
+                    </h1>
+                    <p class="hero__description">
+                        Gestiona casos, documentos y consultas desde una plataforma unificada. 
+                        Automatiza procesos y enfócate en lo que importa: tus clientes.
+                    </p>
+
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number" data-target="500">0</span>+
+                            <span class="hero__stat-label">Abogados activos</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number" data-target="10000">0</span>+
+                            <span class="hero__stat-label">Casos gestionados</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number" data-target="99">0</span>%
+                            <span class="hero__stat-label">Uptime garantizado</span>
+                        </div>
+                    </div>
+
+                    <div class="hero__buttons">
+                        <a href="#pricing" class="btn btn--primary">
+                            <i class="fas fa-bolt"></i> Comenzar gratis
+                        </a>
+                        <a href="#features" class="btn btn--outline">
+                            <i class="fas fa-play-circle"></i> Ver demo
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__mockup" data-aos="fade-left">
+                    <div class="mockup">
+                        <div class="mockup__header">
+                            <div class="mockup__dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="mockup__title">Dashboard - LegalTech Bolivia</span>
+                        </div>
+                        <div class="mockup__body">
+                            <div class="mockup__sidebar">
+                                <div class="mockup__nav-item active"></div>
+                                <div class="mockup__nav-item"></div>
+                                <div class="mockup__nav-item"></div>
+                                <div class="mockup__nav-item"></div>
+                                <div class="mockup__nav-item"></div>
+                            </div>
+                            <div class="mockup__content">
+                                <div class="mockup__card mockup__card--stats">
+                                    <div class="mockup__stat-box"></div>
+                                    <div class="mockup__stat-box"></div>
+                                    <div class="mockup__stat-box"></div>
+                                </div>
+                                <div class="mockup__card mockup__card--chart">
+                                    <div class="mockup__chart-bar" style="height: 60%"></div>
+                                    <div class="mockup__chart-bar" style="height: 80%"></div>
+                                    <div class="mockup__chart-bar" style="height: 45%"></div>
+                                    <div class="mockup__chart-bar" style="height: 90%"></div>
+                                    <div class="mockup__chart-bar" style="height: 70%"></div>
+                                    <div class="mockup__chart-bar" style="height: 55%"></div>
+                                </div>
+                                <div class="mockup__card mockup__card--list">
+                                    <div class="mockup__list-item"></div>
+                                    <div class="mockup__list-item"></div>
+                                    <div class="mockup__list-item"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parallax Shapes -->
+            <div class="hero__shapes">
+                <div class="shape shape--1"></div>
+                <div class="shape shape--2"></div>
+                <div class="shape shape--3"></div>
+                <div class="shape shape--4"></div>
+                <div class="shape shape--5"></div>
+            </div>
+        </section>
+
+        <!-- Trusted By Section -->
+        <section class="trusted section" data-aos="fade-up">
+            <div class="trusted__container container">
+                <p class="trusted__title">Confían en nosotros</p>
+                <div class="trusted__logos">
+                    <div class="trusted__logo">
+                        <i class="fas fa-university"></i>
+                        <span>Colegio de Abogados</span>
+                    </div>
+                    <div class="trusted__logo">
+                        <i class="fas fa-landmark"></i>
+                        <span>Tribunal Supremo</span>
+                    </div>
+                    <div class="trusted__logo">
+                        <i class="fas fa-building-columns"></i>
+                        <span>UMSA Derecho</span>
+                    </div>
+                    <div class="trusted__logo">
+                        <i class="fas fa-gavel"></i>
+                        <span>Min. Justicia</span>
+                    </div>
+                    <div class="trusted__logo">
+                        <i class="fas fa-shield-halved"></i>
+                        <span>Defensoría</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="services__container container">
+                <div class="section__header" data-aos="fade-up">
+                    <span class="section__subtitle">Nuestros Servicios</span>
+                    <h2 class="section__title">Soluciones integrales para <span class="gradient-text">profesionales del derecho</span></h2>
+                    <p class="section__description">Herramientas diseñadas específicamente para el marco legal boliviano</p>
+                </div>
+
+                <div class="services__grid">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-card__icon">
+                            <i class="fas fa-folder-open"></i>
+                        </div>
+                        <h3 class="service-card__title">Gestión de Casos</h3>
+                        <p class="service-card__description">
+                            Organiza y da seguimiento a todos tus casos legales con flujos automatizados y recordatorios inteligentes.
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Explorar <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-card__icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h3 class="service-card__title">Documentos Digitales</h3>
+                        <p class="service-card__description">
+                            Genera contratos, memoriales y documentos legales con plantillas personalizables y firma digital.
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Explorar <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-card__icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="service-card__title">Consultas Online</h3>
+                        <p class="service-card__description">
+                            Realiza consultas virtuales con tus clientes mediante videollamadas integradas y chat en tiempo real.
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Explorar <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="service-card__icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="service-card__title">Analytics & Reportes</h3>
+                        <p class="service-card__description">
+                            Obtén insights de tu práctica legal con dashboards interactivos y reportes automatizados.
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Explorar <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="features__container container">
+                <div class="section__header" data-aos="fade-up">
+                    <span class="section__subtitle">Características</span>
+                    <h2 class="section__title">Potencia tu productividad con <span class="gradient-text">herramientas avanzadas</span></h2>
+                </div>
+
+                <div class="features__grid">
+                    <div class="features__content" data-aos="fade-right">
+                        <div class="feature-item">
+                            <div class="feature-item__icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="feature-item__text">
+                                <h3>Rendimiento Ultra-rápido</h3>
+                                <p>Carga instantánea y respuesta en milisegundos para una experiencia fluida.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-item__icon">
+                                <i class="fas fa-shield-halved"></i>
+                            </div>
+                            <div class="feature-item__text">
+                                <h3>Seguridad Bancaria</h3>
+                                <p>Encriptación AES-256 y cumplimiento con normativas de protección de datos.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-item__icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <div class="feature-item__text">
+                                <h3>100% en la Nube</h3>
+                                <p>Accede desde cualquier dispositivo, en cualquier momento y lugar.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-item__icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="feature-item__text">
+                                <h3>IA Asistente Legal</h3>
+                                <p>Inteligencia artificial para análisis de documentos y sugerencias legales.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="features__visual" data-aos="fade-left">
+                        <div class="progress-ring">
+                            <svg class="progress-ring__svg" viewBox="0 0 200 200">
+                                <circle class="progress-ring__bg" cx="100" cy="100" r="85" />
+                                <circle class="progress-ring__fill" cx="100" cy="100" r="85" 
+                                    stroke-dasharray="534" stroke-dashoffset="80" />
+                            </svg>
+                            <div class="progress-ring__content">
+                                <span class="progress-ring__number" data-target="85">0</span>
+                                <span class="progress-ring__label">% más eficiente</span>
+                            </div>
+                        </div>
+                        <div class="features__badges">
+                            <span class="badge"><i class="fas fa-check"></i> ISO 27001</span>
+                            <span class="badge"><i class="fas fa-check"></i> GDPR Ready</span>
+                            <span class="badge"><i class="fas fa-check"></i> 99.9% Uptime</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing section" id="pricing">
+            <div class="pricing__container container">
+                <div class="section__header" data-aos="fade-up">
+                    <span class="section__subtitle">Planes & Precios</span>
+                    <h2 class="section__title">Elige el plan perfecto para <span class="gradient-text">tu práctica legal</span></h2>
+                    <p class="section__description">Sin contratos a largo plazo. Cancela cuando quieras.</p>
+                </div>
+
+                <div class="pricing__grid">
+                    <!-- Plan Básico -->
+                    <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pricing-card__header">
+                            <h3 class="pricing-card__name">Básico</h3>
+                            <p class="pricing-card__description">Para abogados independientes</p>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">BOB</span>
+                            <span class="pricing-card__amount">149</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li><i class="fas fa-check"></i> Hasta 50 casos activos</li>
+                            <li><i class="fas fa-check"></i> Gestión de documentos</li>
+                            <li><i class="fas fa-check"></i> 5 GB almacenamiento</li>
+                            <li><i class="fas fa-check"></i> Soporte por email</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Consultas online</li>
+                            <li class="disabled"><i class="fas fa-times"></i> IA Asistente</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--outline btn--block">Comenzar</a>
+                    </div>
+
+                    <!-- Plan Profesional -->
+                    <div class="pricing-card pricing-card--featured" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pricing-card__badge">Más Popular</div>
+                        <div class="pricing-card__header">
+                            <h3 class="pricing-card__name">Profesional</h3>
+                            <p class="pricing-card__description">Para bufetes pequeños</p>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">BOB</span>
+                            <span class="pricing-card__amount">349</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li><i class="fas fa-check"></i> Casos ilimitados</li>
+                            <li><i class="fas fa-check"></i> Gestión avanzada de documentos</li>
+                            <li><i class="fas fa-check"></i> 50 GB almacenamiento</li>
+                            <li><i class="fas fa-check"></i> Soporte prioritario 24/7</li>
+                            <li><i class="fas fa-check"></i> Consultas online ilimitadas</li>
+                            <li class="disabled"><i class="fas fa-times"></i> IA Asistente</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary btn--block">Comenzar</a>
+                    </div>
+
+                    <!-- Plan Enterprise -->
+                    <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pricing-card__header">
+                            <h3 class="pricing-card__name">Enterprise</h3>
+                            <p class="pricing-card__description">Para grandes firmas legales</p>
+                        </div>
+                        <div class="pricing-card__price">
+                            <span class="pricing-card__currency">BOB</span>
+                            <span class="pricing-card__amount">699</span>
+                            <span class="pricing-card__period">/mes</span>
+                        </div>
+                        <ul class="pricing-card__features">
+                            <li><i class="fas fa-check"></i> Todo en Profesional</li>
+                            <li><i class="fas fa-check"></i> IA Asistente Legal completo</li>
+                            <li><i class="fas fa-check"></i> Almacenamiento ilimitado</li>
+                            <li><i class="fas fa-check"></i> Manager dedicado</li>
+                            <li><i class="fas fa-check"></i> API personalizada</li>
+                            <li><i class="fas fa-check"></i> SLA garantizado</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--outline btn--block">Contactar ventas</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+            <div class="testimonials__container container">
+                <div class="section__header" data-aos="fade-up">
+                    <span class="section__subtitle">Testimonios</span>
+                    <h2 class="section__title">Lo que dicen nuestros <span class="gradient-text">usuarios</span></h2>
+                </div>
+
+                <div class="testimonials__grid">
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="testimonial-card__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__text">
+                            "LegalTech Bolivia transformó completamente mi práctica. Ahora gestiono el triple de casos con la mitad del esfuerzo administrativo."
+                        </p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="testimonial-card__info">
+                                <strong>Dr. Roberto Mendoza</strong>
+                                <span>Abogado Penalista - La Paz</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="testimonial-card__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__text">
+                            "La función de documentos digitales es increíble. Genero contratos perfectos en minutos, no en horas. Mis clientes están impresionados."
+                        </p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="testimonial-card__info">
+                                <strong>Dra. María Soledad Quispe</strong>
+                                <span>Derecho Corporativo - Santa Cruz</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="testimonial-card__stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonial-card__text">
+                            "Como firma con 15 abogados, necesitábamos una solución escalable. LegalTech Bolivia superó todas nuestras expectativas de colaboración."
+                        </p>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="testimonial-card__info">
+                                <strong>Dr. Fernando Vargas</strong>
+                                <span>Socio Director - Cochabamba</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta section" id="contact">
+            <div class="cta__container container">
+                <div class="cta__card" data-aos="zoom-in">
+                    <div class="cta__content">
+                        <h2 class="cta__title">¿Listo para modernizar tu práctica legal?</h2>
+                        <p class="cta__description">
+                            Únete a más de 500 profesionales del derecho que ya confían en LegalTech Bolivia. 
+                            Comienza tu prueba gratuita de 14 días hoy.
+                        </p>
+                        <form class="cta__form" id="ctaForm">
+                            <div class="cta__input-group">
+                                <input type="email" class="cta__input" placeholder="Tu correo electrónico" required>
+                                <button type="submit" class="btn btn--primary">
+                                    <i class="fas fa-paper-plane"></i> Comenzar
+                                </button>
+                            </div>
+                            <p class="cta__note">
+                                <i class="fas fa-lock"></i> Sin tarjeta de crédito. Cancela cuando quieras.
+                            </p>
+                        </form>
+                    </div>
+                    <div class="cta__visual">
+                        <i class="fas fa-scale-balanced"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <i class="fas fa-scale-balanced"></i>
+                        <span>LegalTech<strong>Bolivia</strong></span>
+                    </a>
+                    <p class="footer__description">
+                        Soluciones tecnológicas innovadoras para el sector legal boliviano. 
+                        Transformando la práctica jurídica desde 2024.
+                    </p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="footer__social"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer__social"><i class="fab fa-github"></i></a>
+                        <a href="#" class="footer__social"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Producto</h3>
+                    <ul class="footer__links">
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#features">Características</a></li>
+                        <li><a href="#pricing">Precios</a></li>
+                        <li><a href="#">Integraciones</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Empresa</h3>
+                    <ul class="footer__links">
+                        <li><a href="#">Sobre nosotros</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreras</a></li>
+                        <li><a href="#">Prensa</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Legal</h3>
+                    <ul class="footer__links">
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Licencias</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Contacto</h3>
+                    <ul class="footer__links">
+                        <li><i class="fas fa-map-marker-alt"></i> La Paz, Bolivia</li>
+                        <li><i class="fas fa-envelope"></i> info@legaltechbolivia.com</li>
+                        <li><i class="fas fa-phone"></i> +591 2 2440000</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 LegalTech Bolivia. Todos los derechos reservados.</p>
+                <p>Desarrollado con <i class="fas fa-heart" style="color: var(--primary)"></i> por Carlos Cartagena Álvarez</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>¡Mensaje enviado correctamente!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

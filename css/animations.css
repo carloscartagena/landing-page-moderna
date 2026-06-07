@@ -1,0 +1,463 @@
+/* ========================================
+   LegalTech Bolivia - Animations
+   Scroll Reveal + Parallax + Hover Effects
+   ======================================== */
+
+/* ===== Scroll Animations (AOS-like) ===== */
+[data-aos] {
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+    transform: translate(0) scale(1);
+}
+
+/* Fade Up */
+[data-aos="fade-up"] {
+    transform: translateY(40px);
+}
+
+[data-aos="fade-up"].aos-animate {
+    transform: translateY(0);
+}
+
+/* Fade Down */
+[data-aos="fade-down"] {
+    transform: translateY(-40px);
+}
+
+[data-aos="fade-down"].aos-animate {
+    transform: translateY(0);
+}
+
+/* Fade Left */
+[data-aos="fade-left"] {
+    transform: translateX(40px);
+}
+
+[data-aos="fade-left"].aos-animate {
+    transform: translateX(0);
+}
+
+/* Fade Right */
+[data-aos="fade-right"] {
+    transform: translateX(-40px);
+}
+
+[data-aos="fade-right"].aos-animate {
+    transform: translateX(0);
+}
+
+/* Zoom In */
+[data-aos="zoom-in"] {
+    transform: scale(0.9);
+}
+
+[data-aos="zoom-in"].aos-animate {
+    transform: scale(1);
+}
+
+/* Delay classes */
+[data-aos-delay="100"] {
+    transition-delay: 0.1s;
+}
+
+[data-aos-delay="200"] {
+    transition-delay: 0.2s;
+}
+
+[data-aos-delay="300"] {
+    transition-delay: 0.3s;
+}
+
+[data-aos-delay="400"] {
+    transition-delay: 0.4s;
+}
+
+[data-aos-delay="500"] {
+    transition-delay: 0.5s;
+}
+
+/* ===== Parallax Shape Floating Keyframes ===== */
+@keyframes float-1 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    25% {
+        transform: translate(20px, -30px) rotate(5deg);
+    }
+    50% {
+        transform: translate(-10px, -50px) rotate(-3deg);
+    }
+    75% {
+        transform: translate(15px, -20px) rotate(2deg);
+    }
+}
+
+@keyframes float-2 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    25% {
+        transform: translate(-25px, 20px) rotate(-5deg);
+    }
+    50% {
+        transform: translate(15px, 40px) rotate(3deg);
+    }
+    75% {
+        transform: translate(-20px, 10px) rotate(-2deg);
+    }
+}
+
+@keyframes float-3 {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    33% {
+        transform: translate(30px, -20px) scale(1.05);
+    }
+    66% {
+        transform: translate(-20px, 30px) scale(0.95);
+    }
+}
+
+@keyframes float-4 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate(-30px, -40px) rotate(180deg);
+    }
+}
+
+@keyframes float-5 {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    25% {
+        transform: translate(10px, 20px) rotate(90deg);
+    }
+    50% {
+        transform: translate(-15px, -10px) rotate(180deg);
+    }
+    75% {
+        transform: translate(20px, -30px) rotate(270deg);
+    }
+}
+
+.shape--1 {
+    animation: float-1 12s ease-in-out infinite;
+}
+
+.shape--2 {
+    animation: float-2 10s ease-in-out infinite;
+}
+
+.shape--3 {
+    animation: float-3 14s ease-in-out infinite;
+}
+
+.shape--4 {
+    animation: float-4 16s ease-in-out infinite;
+}
+
+.shape--5 {
+    animation: float-5 11s ease-in-out infinite;
+}
+
+/* ===== Mockup Card Pulse ===== */
+@keyframes mockup-pulse {
+    0%, 100% {
+        box-shadow: 0 20px 60px rgba(99, 102, 241, 0.15);
+    }
+    50% {
+        box-shadow: 0 25px 80px rgba(99, 102, 241, 0.25);
+    }
+}
+
+.mockup {
+    animation: mockup-pulse 4s ease-in-out infinite;
+}
+
+/* Mockup chart bar animation */
+@keyframes chart-grow {
+    from {
+        transform: scaleY(0);
+    }
+    to {
+        transform: scaleY(1);
+    }
+}
+
+.mockup__chart-bar {
+    transform-origin: bottom;
+    animation: chart-grow 1.5s ease-out forwards;
+}
+
+.mockup__chart-bar:nth-child(1) { animation-delay: 0.1s; }
+.mockup__chart-bar:nth-child(2) { animation-delay: 0.2s; }
+.mockup__chart-bar:nth-child(3) { animation-delay: 0.3s; }
+.mockup__chart-bar:nth-child(4) { animation-delay: 0.4s; }
+.mockup__chart-bar:nth-child(5) { animation-delay: 0.5s; }
+.mockup__chart-bar:nth-child(6) { animation-delay: 0.6s; }
+
+/* ===== Scroll Progress Bar Animation ===== */
+@keyframes progress-glow {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.3);
+    }
+}
+
+.scroll-progress {
+    animation: progress-glow 2s ease-in-out infinite;
+}
+
+/* ===== Hover Effects ===== */
+
+/* Button ripple effect */
+.btn--primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn--primary::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: -100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn--primary:hover::after {
+    left: 100%;
+}
+
+/* Service card icon rotation */
+.service-card:hover .service-card__icon {
+    animation: icon-bounce 0.5s ease;
+}
+
+@keyframes icon-bounce {
+    0%, 100% {
+        transform: scale(1.1);
+    }
+    50% {
+        transform: scale(1.2) rotate(5deg);
+    }
+}
+
+/* Nav link hover animation */
+.nav__link {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Testimonial card shimmer */
+.testimonial-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.03), transparent);
+    transition: left 0.8s ease;
+    pointer-events: none;
+}
+
+.testimonial-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.testimonial-card:hover::before {
+    left: 100%;
+}
+
+/* ===== Pricing Glow Effect ===== */
+@keyframes pricing-glow {
+    0%, 100% {
+        box-shadow: 0 10px 40px rgba(99, 102, 241, 0.25);
+    }
+    50% {
+        box-shadow: 0 15px 60px rgba(99, 102, 241, 0.4);
+    }
+}
+
+.pricing-card--featured {
+    animation: pricing-glow 3s ease-in-out infinite;
+}
+
+/* Pricing card hover border animation */
+.pricing-card::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    background: var(--gradient-primary);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.pricing-card:hover::after {
+    opacity: 1;
+}
+
+.pricing-card {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== Progress Ring Animation ===== */
+@keyframes ring-rotate {
+    from {
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: rotate(270deg);
+    }
+}
+
+.progress-ring__svg {
+    filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.3));
+}
+
+/* ===== Logo Marquee Effect ===== */
+@keyframes slide-logos {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===== Entrance Animations ===== */
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-in-down {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-in-left {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fade-in-right {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scale-in {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ===== Toast Animation ===== */
+@keyframes toast-slide-in {
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes toast-slide-out {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+}
+
+/* ===== CTA Background Animation ===== */
+@keyframes cta-bg-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.cta__card {
+    background-size: 200% 200%;
+    animation: cta-bg-shift 8s ease infinite;
+}
+
+/* ===== Reduced Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .shape {
+        animation: none !important;
+    }
+
+    .mockup {
+        animation: none !important;
+    }
+}
